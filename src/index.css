@@ -1,0 +1,54 @@
+body {
+  margin: 0;
+  font-family: 'Georgia', 'Times New Roman', serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: #0f1419;
+  color: #f4f1e8;
+  line-height: 1.6;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* Custom scrollbar for contemplative feel */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1a1a2e;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(45deg, #d4af37, #8b4513);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(45deg, #f4d03f, #a0522d);
+}
+
+/* Smooth transitions */
+* {
+  box-sizing: border-box;
+  transition: all 0.2s ease;
+}
+
+/* Custom input and textarea styling */
+input, textarea {
+  font-family: 'Georgia', serif !important;
+}
+
+input::placeholder, textarea::placeholder {
+  color: rgba(244, 241, 232, 0.6) !important;
+  font-style: italic;
+}
+
+/* Selection color */
+::selection {
+  background: rgba(212, 175, 55, 0.3);
+  color: #f4f1e8;
+}
